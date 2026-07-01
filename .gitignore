@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Test / coverage
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# AWS CDK (Phase 7)
+cdk.out/
+.cdk.staging/
+
+# LangGraph dev (optional local checkpoint DB)
+.langgraph_api/
+*.sqlite
+*.sqlite3
+
+# Misc
+*.tgz
+.turbo/

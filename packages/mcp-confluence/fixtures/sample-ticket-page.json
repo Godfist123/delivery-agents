@@ -1,0 +1,13 @@
+{
+  "id": "123456",
+  "title": "PROJ-456 Payment webhook handler",
+  "body": {
+    "storage": {
+      "value": "<h2>Description</h2><p>Implement a webhook handler for payment events.</p><h2>Acceptance Criteria</h2><ul><li>Handle payment.succeeded events</li><li>Handle payment.failed events</li><li>Add unit tests with Vitest</li></ul><p><ac:link><ri:page ri:content-title=\"Payment API Guide\" /></ac:link></p>"
+    }
+  },
+  "_links": {
+    "base": "https://confluence.example.com/wiki",
+    "webui": "/spaces/ENG/pages/123456"
+  }
+}

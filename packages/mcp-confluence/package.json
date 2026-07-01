@@ -1,0 +1,40 @@
+{
+  "name": "@delivery-agents/mcp-confluence",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "mcp-confluence": "./dist/server.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@delivery-agents/core": "workspace:*",
+    "@guyplusplus/turndown-plugin-gfm": "^1.0.7",
+    "@langchain/aws": "^0.1.6",
+    "@langchain/core": "^0.3.42",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "turndown": "^7.2.0",
+    "turndown-plugin-confluence-to-gfm": "^0.5.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}
