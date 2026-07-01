@@ -27,6 +27,12 @@ const envSchema = z.object({
     .enum(["true", "false"])
     .default("true")
     .transform((value) => value === "true"),
+  INTERNAL_KB_ID: z.string().optional(),
+  INTERNAL_KB_TOP_K: z.coerce.number().default(5),
+  MOCK_INTERNAL_RAG: z
+    .enum(["true", "false"])
+    .default("true")
+    .transform((value) => value === "true"),
 });
 
 export type Env = z.infer<typeof envSchema>;
